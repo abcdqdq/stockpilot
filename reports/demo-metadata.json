@@ -1,0 +1,35 @@
+{
+  "capture": "Successive screenshots of actual browser interactions, approximately 2 fps; encoded at 24 fps. Silent English walkthrough. Pauses between tool calls shortened.",
+  "frames": 95,
+  "duration_seconds": 43.142315769195555,
+  "scenes": [
+    {
+      "label": "StockPilot | Real M5 sales, traceable forecasts and inventory decisions",
+      "start": 0.0
+    },
+    {
+      "label": "Direct multi-horizon forecasts | Daily intervals and held-out evaluation",
+      "start": 3.5563882827758793
+    },
+    {
+      "label": "Model comparison | Report improvements and limitations",
+      "start": 15.36300139427185
+    },
+    {
+      "label": "Data validation and provenance | 300 series and 300,000 observations",
+      "start": 21.742700338363644
+    },
+    {
+      "label": "Inventory simulation | Four policies under identical assumptions",
+      "start": 28.06364102363586
+    },
+    {
+      "label": "Versioned experiments and 8,400 actuals | Issued forecasts remain unchanged",
+      "start": 35.70268120765686
+    }
+  ],
+  "resolution": [
+    1425,
+    891
+  ]
+}

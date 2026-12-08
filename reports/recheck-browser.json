@@ -1,0 +1,58 @@
+{
+  "verified_at": "2026-12-08T14:54:46.063Z",
+  "base_url": "http://127.0.0.1:8765",
+  "pages": [
+    {
+      "page": "Overview",
+      "bodyWidth": 1506,
+      "han": false,
+      "heading": "Make every stock decision count.",
+      "lang": "en",
+      "viewport": 1521
+    },
+    {
+      "page": "Forecasts",
+      "bodyWidth": 1506,
+      "han": false,
+      "heading": "Forecasts",
+      "lang": "en",
+      "viewport": 1521
+    },
+    {
+      "page": "Model Lab",
+      "bodyWidth": 1506,
+      "han": false,
+      "heading": "Model Lab",
+      "lang": "en",
+      "viewport": 1521
+    },
+    {
+      "page": "Data Center",
+      "bodyWidth": 1506,
+      "han": false,
+      "heading": "Data Center",
+      "lang": "en",
+      "viewport": 1521
+    },
+    {
+      "page": "Monitoring",
+      "bodyWidth": 1506,
+      "han": false,
+      "heading": "Monitoring",
+      "lang": "en",
+      "viewport": 1521
+    }
+  ],
+  "inventory": {
+    "pending_at_parameter_edit": true,
+    "stale_table_after_response": false,
+    "stock_45_total_costs": [
+      528.35,
+      548.7,
+      475.1,
+      468.1
+    ]
+  },
+  "monitor_message": "Matched 8400 rows from this upload (0 new, 8400 updated). Total matched: 8400.",
+  "console_logs": []
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "feature": "mean_28",
+    "gain": 630129.4460430145
+  },
+  {
+    "feature": "series",
+    "gain": 109224.09705734253
+  },
+  {
+    "feature": "mean_7",
+    "gain": 9988.734313964844
+  },
+  {
+    "feature": "zero_56",
+    "gain": 8546.389925003052
+  },
+  {
+    "feature": "weekday",
+    "gain": 2601.399974822998
+  },
+  {
+    "feature": "trend",
+    "gain": 2337.5143899917603
+  },
+  {
+    "feature": "same_weekday_4w",
+    "gain": 1447.1888103485107
+  },
+  {
+    "feature": "last_sale",
+    "gain": 762.4223928451538
+  },
+  {
+    "feature": "std_28",
+    "gain": 348.8191976547241
+  },
+  {
+    "feature": "day_of_month",
+    "gain": 282.42640113830566
+  },
+  {
+    "feature": "mean_56",
+    "gain": 131.34060096740723
+  },
+  {
+    "feature": "horizon",
+    "gain": 44.68829917907715
+  },
+  {
+    "feature": "store",
+    "gain": 0.0
+  },
+  {
+    "feature": "category",
+    "gain": 0.0
+  },
+  {
+    "feature": "month",
+    "gain": 0.0
+  },
+  {
+    "feature": "weekend",
+    "gain": 0.0
+  },
+  {
+    "feature": "day_index",
+    "gain": 0.0
+  },
+  {
+    "feature": "last_price",
+    "gain": 0.0
+  },
+  {
+    "feature": "price_missing",
+    "gain": 0.0
+  }
+]

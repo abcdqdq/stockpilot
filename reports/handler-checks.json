@@ -1,0 +1,46 @@
+{
+  "scope": "Direct Python handler checks, no HTTP transport/browser exercised",
+  "run_id": "run_b5e2639e9e58",
+  "checks": [
+    {
+      "handler": "bootstrap",
+      "valid_json": true,
+      "json_bytes": 31264
+    },
+    {
+      "handler": "overview",
+      "valid_json": true,
+      "json_bytes": 61624
+    },
+    {
+      "handler": "forecast_7",
+      "valid_json": true,
+      "json_bytes": 13818
+    },
+    {
+      "handler": "forecast_28",
+      "valid_json": true,
+      "json_bytes": 20845
+    },
+    {
+      "handler": "experiments",
+      "valid_json": true,
+      "json_bytes": 38999
+    },
+    {
+      "handler": "failure_cases",
+      "valid_json": true,
+      "json_bytes": 1449
+    },
+    {
+      "handler": "monitor",
+      "valid_json": true,
+      "json_bytes": 3528
+    },
+    {
+      "handler": "inventory",
+      "valid_json": true,
+      "json_bytes": 21788
+    }
+  ]
+}

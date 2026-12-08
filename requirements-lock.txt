@@ -1,0 +1,24 @@
+# Versions verified on Python 3.11. This is the portable direct/runtime dependency lock.
+fastapi==0.165.1
+starlette==1.10.0
+uvicorn==0.55.0
+python-multipart==0.0.34
+pandas==2.2.3
+numpy==1.26.4
+scipy==1.17.1
+lightgbm==4.7.0
+scikit-learn==1.9.1
+pyarrow==23.0.1
+SQLAlchemy==2.1.10
+psycopg[binary]==3.3.9
+httpx==0.28.1
+pytest==9.2.0
+matplotlib==3.10.8
+pydantic==2.13.4
+pydantic-core==2.46.4
+anyio==4.16.0
+annotated-doc==0.0.7
+typing_extensions==4.16.0
+joblib==1.6.0
+narwhals==2.30.0
+threadpoolctl==3.8.0

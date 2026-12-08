@@ -1,0 +1,42 @@
+{
+  "verified_at": "2026-12-08T14:56:42.236904+00:00",
+  "docker_stack_restarted": true,
+  "monitor_and_provenance_unchanged_after_restart": true,
+  "services": [
+    {
+      "url": "http://127.0.0.1:8765",
+      "run_id": "run_b5e2639e9e58",
+      "status": "ok",
+      "actuals_rows": 8400,
+      "forecasts_sha256": "106159d00d61228852cbce405972e21b6d5a506f744c46e53d19da1af4243997",
+      "html_sha256": "57c69756bd7cf136e45f049417ba7dd99bf98a7c307c42c986bdd5ff1beab3da"
+    },
+    {
+      "url": "http://127.0.0.1:8766",
+      "run_id": "run_6e633e37ffed",
+      "status": "ok",
+      "actuals_rows": 8400,
+      "forecasts_sha256": "a288a338600baa365eb88334c8898900fc83f4022060e33c4c622072e418256e",
+      "html_sha256": "57c69756bd7cf136e45f049417ba7dd99bf98a7c307c42c986bdd5ff1beab3da"
+    }
+  ],
+  "changed_application_files_since_training": [
+    "data.py",
+    "main.py"
+  ],
+  "current_application_source_sha256": "54673f165c5fb1101899ffeb056e831ab3456228746e431781bb98c2d9b0f32f",
+  "training_application_source_sha256": "241b161b21e29bd3adb0322fd32896f2ac7cdb4c1f62c619f5cd61013285007e",
+  "formal_model_retrained": false,
+  "containers": [
+    {
+      "name": "/stockpilot-db-1",
+      "restart_policy": "unless-stopped",
+      "status": "running"
+    },
+    {
+      "name": "/stockpilot-stockpilot-1",
+      "restart_policy": "unless-stopped",
+      "status": "running"
+    }
+  ]
+}

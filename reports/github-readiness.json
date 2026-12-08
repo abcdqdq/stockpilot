@@ -1,0 +1,44 @@
+{
+  "verified_at": "2026-12-08T15:28:10.419631+00:00",
+  "scope": "Exported source checkout; reused installed locked Python environment, cached public M5 archive and cached npm packages. No public repository was created or pushed.",
+  "backend_tests_passed": 28,
+  "frontend_clean_npm_ci_and_build": "passed",
+  "repository_links_and_package_scan": "passed",
+  "git_ignore_rules": "passed for data/runtime/dependencies/build output/env files/ZIPs/tsbuildinfo",
+  "preparation": {
+    "series": 300,
+    "rows": 300000,
+    "days": 1000,
+    "dataset_sha256": "b704aa371666ebd76097c1b1790adade509bd9ec44f6d0770d351562e708d4eb"
+  },
+  "reproduction": {
+    "run_id": "run_128de9623cb1",
+    "source_sha256": "54673f165c5fb1101899ffeb056e831ab3456228746e431781bb98c2d9b0f32f",
+    "held_out_evaluations_identical_to_recorded_release": true,
+    "forecast_sha256": "106159d00d61228852cbce405972e21b6d5a506f744c46e53d19da1af4243997",
+    "forecast_bytes_identical_to_recorded_native_release": true,
+    "actuals_rows": 8400
+  },
+  "report_rendering": "passed",
+  "app_startup_and_routes": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/docs",
+      "status": 200
+    },
+    {
+      "path": "/api/health",
+      "status": 200
+    },
+    {
+      "path": "/api/bootstrap",
+      "status": 200
+    }
+  ],
+  "forecast_endpoint_28_days": "passed",
+  "hosted_github_actions": "not executed; workflow prepared",
+  "privacy": "Published hostnames normalized and Docker workspace labels omitted; outcomes retained."
+}

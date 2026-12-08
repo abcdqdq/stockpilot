@@ -1,0 +1,22 @@
+{
+  "postgresql_restart_preserved_run": true,
+  "postgresql_restart_preserved_actuals": true,
+  "forecasts_unchanged_after_restart": true,
+  "windows_linux_prediction_values_identical": true,
+  "maximum_absolute_differences": {
+    "cumulative_lower": 0.0,
+    "cumulative_point": 0.0,
+    "cumulative_upper": 0.0,
+    "lower": 0.0,
+    "point": 0.0,
+    "raw_lower": 0.0,
+    "raw_upper": 0.0,
+    "upper": 0.0
+  },
+  "parquet_byte_difference": "horizon uses platform-dependent NumPy integer width (Windows int32, Linux int64); all values and keys match exactly.",
+  "source_matches_training_snapshot": true,
+  "dataset_sha256": "b704aa371666ebd76097c1b1790adade509bd9ec44f6d0770d351562e708d4eb",
+  "local_run": "run_b5e2639e9e58",
+  "docker_run": "run_6e633e37ffed",
+  "actuals_rows": 8400
+}

@@ -1,0 +1,2 @@
+{"CreatedAt": "2026-12-07 19:40:36 +0000 GMT", "Health": "healthy", "Image": "postgres:17-bookworm", "Name": "stockpilot-db-1", "Ports": "5432/tcp", "Service": "db", "State": "running", "Status": "Up 7 minutes (healthy)"}
+{"CreatedAt": "2026-12-07 19:55:51 +0000 GMT", "Health": "healthy", "Image": "stockpilot-stockpilot", "Name": "stockpilot-stockpilot-1", "Ports": "127.0.0.1:8766->8765/tcp", "Service": "stockpilot", "State": "running", "Status": "Up 5 minutes (healthy)"}

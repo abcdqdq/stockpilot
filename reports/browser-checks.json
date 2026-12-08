@@ -1,0 +1,29 @@
+{
+  "language": "English",
+  "pages": [
+    "Overview",
+    "Forecasts",
+    "Model Lab",
+    "Inventory",
+    "Data Center",
+    "Monitoring"
+  ],
+  "desktop_viewport": [
+    1440,
+    900
+  ],
+  "mobile_viewport": [
+    390,
+    844
+  ],
+  "mobile_scroll_width": 375,
+  "console_errors": [],
+  "console_warnings": [],
+  "english_rendered_text_checked": true,
+  "csv_invalid_error": "Missing columns: date, item_id, sales, store_id",
+  "training_run": "run_b5e2639e9e58",
+  "training_completed_in_ui": true,
+  "actuals_rows": 8400,
+  "report_and_forecast_downloads_verified": true,
+  "scope": "Browser acceptance; see VALIDATION.md for pre-translation vs final-English coverage."
+}

@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:03,556
+StockPilot | Real M5 sales, traceable forecasts and inventory decisions
+
+2
+00:00:03,556 --> 00:00:15,363
+Direct multi-horizon forecasts | Daily intervals and held-out evaluation
+
+3
+00:00:15,363 --> 00:00:21,742
+Model comparison | Report improvements and limitations
+
+4
+00:00:21,742 --> 00:00:28,063
+Data validation and provenance | 300 series and 300,000 observations
+
+5
+00:00:28,063 --> 00:00:35,702
+Inventory simulation | Four policies under identical assumptions
+
+6
+00:00:35,702 --> 00:00:43,142
+Versioned experiments and 8,400 actuals | Issued forecasts remain unchanged

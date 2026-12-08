@@ -1,0 +1,12 @@
+{
+  "run_id": "run_b5e2639e9e58",
+  "source": "M5 sales_test_evaluation.csv; historical offline replay",
+  "matched_rows": 8400,
+  "start": "2016-05-23",
+  "end": "2016-06-19",
+  "mae": 1.0261188543026118,
+  "coverage": 0.8907142857142857,
+  "forecast_sha256_before": "106159d00d61228852cbce405972e21b6d5a506f744c46e53d19da1af4243997",
+  "forecast_sha256_after": "106159d00d61228852cbce405972e21b6d5a506f744c46e53d19da1af4243997",
+  "model_retrained": false
+}

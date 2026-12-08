@@ -1,0 +1,33 @@
+services:
+  stockpilot:
+    build: .
+    ports:
+      - "127.0.0.1:${STOCKPILOT_PORT:-8765}:8765"
+    environment:
+      DATABASE_URL: postgresql+psycopg://stockpilot:stockpilot_local@db:5432/stockpilot
+      STOCKPILOT_HOME: /app/runtime
+    volumes:
+      - artifacts:/app/runtime
+      - raw-data:/app/data
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+  db:
+    image: postgres:17-bookworm
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: stockpilot
+      POSTGRES_USER: stockpilot
+      POSTGRES_PASSWORD: stockpilot_local
+    volumes:
+      - database:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U stockpilot"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+volumes:
+  artifacts:
+  raw-data:
+  database:

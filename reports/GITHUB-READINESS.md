@@ -30,8 +30,8 @@ The landing README includes a real screenshot, a linked walkthrough, measured ba
 
 Original local verification metadata is retained in the ignored runtime directory. Published copies omit workspace usernames/paths and normalize test hostnames while retaining measurements and test outcomes. No external data rights or open-source code license are asserted beyond [NOTICE.md](../NOTICE.md).
 
-## Publication status
+## Publication status at the packaging check
 
-The package is ready to add to a GitHub repository. No remote repository, push or public deployment was performed. The included Windows/Ubuntu Actions workflow has not yet run on GitHub; the local evidence must not be presented as hosted CI results.
+At the time of this packaging check, no remote repository, push or public deployment had been performed, and the Windows/Ubuntu Actions workflow had not run on GitHub. These local results must not be presented as hosted CI evidence. The project was subsequently published at [abcdqdq/stockpilot](https://github.com/abcdqdq/stockpilot); use its [Actions page](https://github.com/abcdqdq/stockpilot/actions/workflows/ci.yml) for current hosted results.
 
 The release script checks selected files and embeds their SHA-256 values in `RELEASE-MANIFEST.json`. Rebuilding produces identical-content source/results and GitHub ZIPs. The pattern scan is a focused packaging check, not a complete security audit.

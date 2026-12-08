@@ -1,5 +1,7 @@
 # StockPilot
 
+[![StockPilot checks](https://github.com/abcdqdq/stockpilot/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/abcdqdq/stockpilot/actions/workflows/ci.yml)
+
 **Probabilistic retail forecasting and inventory decisions, from observed sales to a working application.**
 
 StockPilot is an applied machine learning portfolio project that connects data validation, 28-day forecasts, chronological evaluation and inventory simulation. It combines a reproducible M5 study with an English-language dashboard, a FastAPI service and persistent experiment artifacts.
@@ -53,6 +55,11 @@ See [full results and limitations](reports/RESULTS.md), [machine-readable metric
 Prerequisite: Docker with Compose and a running Linux container engine. Run these commands from the extracted or cloned **StockPilot repository root**, containing `compose.yaml`.
 
 ```sh
+git clone https://github.com/abcdqdq/stockpilot.git
+cd stockpilot
+```
+
+```sh
 docker compose up --build -d
 docker compose exec stockpilot python scripts/prepare_m5.py --series 300 --days 1000
 docker compose exec stockpilot python scripts/reproduce.py --trees 90
@@ -93,7 +100,7 @@ The **8 December 2026** application recheck recorded:
 - Successful TypeScript/production builds and browser checks of the English workflow.
 - Verified persistence across a Docker stack restart and unchanged issued forecasts after actuals imports.
 
-These are dated local verification results. A [GitHub Actions workflow](.github/workflows/ci.yml) is included; its hosted status is established after the repository is pushed. See [VALIDATION.md](VALIDATION.md) for evidence and scope, including three non-failing deprecation warnings.
+These are dated local verification results. The [GitHub Actions workflow](https://github.com/abcdqdq/stockpilot/actions/workflows/ci.yml) runs backend tests on Windows and Ubuntu plus the frontend build; the badge above reports its current status. See [VALIDATION.md](VALIDATION.md) for local evidence and scope, including three non-failing deprecation warnings.
 
 After native installation, use the virtual environment's Python:
 

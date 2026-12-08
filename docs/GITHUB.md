@@ -1,5 +1,7 @@
 # Publish the portfolio repository
 
+The published portfolio is [abcdqdq/stockpilot](https://github.com/abcdqdq/stockpilot). [Hosted CI runs](https://github.com/abcdqdq/stockpilot/actions/workflows/ci.yml) are separate from the historical local verification records. The instructions below also apply to publishing your own separate copy.
+
 The portable archive contains a standalone `stockpilot/` repository layout. Publish that directory's **contents**, so `README.md`, `app/`, `frontend/` and `.github/` are at the repository root. Do not upload the surrounding workspace or only the ZIP file.
 
 ## Repository presentation
@@ -49,4 +51,4 @@ python scripts/check_repository.py
 python scripts/package_project.py
 ```
 
-Use the virtual environment's Python. Packaging creates `StockPilot-source-and-results.zip` and `StockPilot-GitHub.zip` with identical contents, including an embedded file-hash manifest. A directory allowlist excludes raw data, runtime artifacts and dependencies. Neither packaging nor the repository check publishes anything to GitHub.
+Use the virtual environment's Python. Packaging creates `StockPilot-source-and-results.zip` and `StockPilot-GitHub.zip` with identical contents, including an embedded file-hash manifest. The manifest describes the ZIP's exact bytes and is ignored by Git, whose text normalization can change line endings. A directory allowlist excludes raw data, runtime artifacts and dependencies. Neither packaging nor the repository check publishes anything to GitHub.
